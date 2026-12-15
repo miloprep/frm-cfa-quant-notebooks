@@ -38,6 +38,14 @@ MiloPrep also hosts a free, read-only remote **Model Context Protocol (MCP)** se
 }
 ```
 
+## Free Printable Formula Reference PDFs (No Sign-Up)
+
+Download crisp 4-page desk reference sheets covering the exact equations verified in these notebooks:
+
+- **FRM Part I Quant, VaR & Valuation Formula Sheet (PDF):** https://www.miloprep.com/downloads/reference-sheets/frm-part-1-formula-sheet.pdf
+- **CFA Level I Master Formula & BA II Plus Cheat Sheet (PDF):** https://www.miloprep.com/downloads/reference-sheets/cfa-level-1-formula-sheet.pdf
+- **US CMA Part 1 & Part 2 Master Formula Sheet (PDF):** https://www.miloprep.com/downloads/reference-sheets/cma-formula-sheet.pdf
+
 ## Study Guides & Free Practice
 
 - **FRM Study Guide & Blueprint:** https://www.miloprep.com/frm
